@@ -1,0 +1,2 @@
+flask>=3.0.0
+# SQLite is built-in — no extra DB driver needed
